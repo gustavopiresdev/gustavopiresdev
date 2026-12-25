@@ -42,7 +42,7 @@ JavaScript · [site](https://cantodapizza.netlify.app/) · [código](https://git
 
 Site de transfer que liga São Luís a Barreirinhas e Jericoacoara. O turista escolhe a rota e o carro e já vê o preço, com a taxa noturna incluída quando o horário pede.
 
-JavaScript · [site](https://exploretuors.netlify.app/) · [código](https://github.com/GustavoPires275/site-gabriel) · [versão em React](https://github.com/GustavoPires275/explore-tours-transfer)
+JavaScript · [site](https://exploretuorstransfer.netlify.app/) · [código](https://github.com/GustavoPires275/site-gabriel) · [versão em React](https://github.com/GustavoPires275/explore-tours-transfer)
 
 ### Nutrologia
 
